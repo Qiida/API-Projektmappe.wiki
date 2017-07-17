@@ -3,7 +3,7 @@ Starte Tests:
 Test | Abstand 10 cm
 --- | ---
 Geschrieben von | Qi Da Ye
-Was wird getestet  | Bleibt die gruene LED aus?
+Was wird getestet  | Bleibt die grüne LED aus?
 Dateiname | Testing_A05.ino
 Testergebnis | **Erfolgreich**
 -------------------------------------
@@ -11,7 +11,7 @@ Testergebnis | **Erfolgreich**
 Test | Abstand 15 cm
 --- | ---
 Geschrieben von | Qi Da Ye
-Was wird getestet  | Geht die gruene LED an?
+Was wird getestet  | Geht die grüne LED an?
 Dateiname | Testing_A05.ino
 Testergebnis | **Erfolgreich**
 -------------------------------------
@@ -19,7 +19,7 @@ Testergebnis | **Erfolgreich**
 Test | Abstand 16 cm
 --- | ---
 Geschrieben von | Qi Da Ye
-Was wird getestet  | Bleibt die gruene LED aus?
+Was wird getestet  | Bleibt die grüne LED aus?
 Dateiname | Testing_A05.ino
 Testergebnis | **Erfolgreich**
 -------------------------------------
